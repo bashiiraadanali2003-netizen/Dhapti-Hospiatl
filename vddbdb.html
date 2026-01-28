@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Doclab - home</title>
+  <meta name="title" content="Doclab - home">
+  <meta name="description" content="This is a medical html template made by codewithsadee">
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preload" as="image" href="./assets/images/hero-banner.png">
+  <link rel="preload" as="image" href="./assets/images/hero-bg.png">
+
+  <style>
+    /* Koodhkan yar ee CSS-ka ah wuxuu hagaajinayaa muuqaalka qaybta cusub */
+    .hero-description {
+      color: var(--oxford-blue-1);
+      font-size: 1.8rem;
+      margin-block: 20px 30px;
+      line-height: 1.6;
+      max-width: 500px;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .btn-outline {
+      background: none;
+      color: var(--verdigris);
+      border: 2px solid var(--verdigris);
+    }
+    .btn-outline:is(:hover, :focus) {
+      background: var(--verdigris);
+      color: var(--white);
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <div class="preloader" data-preloader>
+    <div class="circle"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="./assets/images/logo.svg" width="136" height="46" alt="Doclab home">
+      </a>
+
+      <nav class="navbar" data-navbar>
+        <div class="navbar-top">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="136" height="46" alt="Doclab home">
+          </a>
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+          <li><a href="#" class="navbar-link title-md">Home</a></li>
+          <li><a href="./doctors/doctors.html" class="navbar-link title-md">Doctors</a></li>
+          <li><a href="./nav/services.html" class="navbar-link title-md">Services</a></li>
+          <li><a href="./blogg/blog.html" class="navbar-link title-md">Blog</a></li>
+          <li><a href="./contact/contact.html" class="navbar-link title-md">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-open-btn" aria-label="open menu"

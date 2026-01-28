@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>Dhapti-Hospital</title>
+  <meta name="title" content="Dhapti - Hospital">
+  <meta name="description" content="This is a madical html template made by codewithsadee">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Rubik:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-banner.png">
+  <link rel="preload" as="image" href="./assets/images/hero-bg.png">
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #PRELOADER
+  -->
+
+  <div class="preloader" data-preloader>
+    <div class="circle"></div>
+  </div>
+
+
+
+
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./Gemini_Generated_Image_9oqzgd9oqzgd9oqz-removebg-preview.png" width="136" height="46" alt="Doclab home">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="navbar-top">
+
+          <a href="#" class="logo">
+            <img src="./Gemini_Generated_Image_os7dq2os7dq2os7d-removebg-preview.png" width="136" height="46" alt="Doclab home">
+          </a>
+
+          <button class="nav-close-btn" aria-label="clsoe menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+
+        </div>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link title-md">Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./doctors/doctors.html" class="navbar-link title-md">Doctors</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./nav/services.html" class="navbar-link title-md">Services</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./blogg/blog.html" class="navbar-link title-md">Blog</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./contact/contact.html" class="navbar-link title-md">Contact</a>
+          </li>
+
+        </ul>
+
+        <ul class="social-list">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-pinterest"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-youtube"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline"></ion-icon>
+      </button>
+
+      <a href="./appointment/appointment.html" class="btn has-before title-md">Make Appointment</a>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero" style="background-image: url('./assets/images/hero-bg.png')" aria-label="home">
+        <div class="container">
+
+          <div class="hero-content">
+
+            <p class="hero-subtitle has-before" data-reveal="left">Welcome To Dhapti Hospital</p>
+
+            <h1 class="headline-lg hero-title" data-reveal="left">
+              Ku Soo Dhawoow <br>
+              Gacmo Furan.
+            </h1>
+
+            <!-- <div class="hero-card" data-reveal="left">
+
+              <p class="title-lg card-text">
+                Search doctors. clinics. hospitals. etc.
+              </p>
+
+              <div class="wrapper">
+
+                <div class="input-wrapper title-lg">
+                  <input type="text" name="location" placeholder="Locations" class="input-field">
+
+                  <ion-icon name="location"></ion-icon>
+                </div>
+
+                <button class="btn has-before">
+                  <ion-icon name="search"></ion-icon>
+
+                  <span class="span title-md">Find Now</span>
+                </button>
+
+              </div>
+
+            </div> -->
+
+            <div hero-card>
+            <p class="section-text"  style="margin-block: 20px 30px; font-size: 1.8rem; color:white;">
+  Waxaan kuu haynaa dhaqaatiirta ugu khibradda badan dalka. 
+  Doclab waa hooyga caafimaadkaaga iyo badqabka qoyskaaga.
+</p>
+
+<div class="wrapper" style="display: flex; gap: 15px;">
+  <a href="./appointment/appointment.html" class="btn has-before title-md">Qabso Ballan</a>
+  <a href="./nav/services.html" class="btn title-md" style="background: none; color: var(--verdigris); border: 2px solid var(--verdigris);">Adeegyada</a>
+</div>
+</div>
+
+          </div>
+
+          <figure class="hero-banner" data-reveal="right">
+            <img src="./assets/images/hero-banner.png" width="590" height="517" loading="eager" alt="hero banner"
+              class="w-100">
+          </figure>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+
+      <section class="service" aria-label="service">
+        <div class="container">
+
+          <ul class="service-list">
+
+            <li>
+              <div class="service-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-1.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="headline-sm card-title">
+                  <a href="#">Psychiatry</a>
+                </h3>
+
+                <p class="card-text">
+                Waxaan bixinaa daryeel tayo leh oo loogu talagalay caafimaadka maskaxda iyo nafsadda.
+                </p>
+
+                <button class="btn-circle" aria-label="read more about psychiatry">
+                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                </button>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-2.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="headline-sm card-title">
+                  <a href="#">Gynecology</a>
+                </h3>
+
+                <p class="card-text">
+                  Waxaan bixinaa daryeel dhammaystiran oo loogu talagalay caafimaadka haweenka iyo dhalmada, annagoo hubinayna bedqabka hooyada iyo dhallaanka.
+                </p>
+
+                <button class="btn-circle" aria-label="read more about Gynecology">
+                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                </button>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-3.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="headline-sm card-title">
+                  <a href="#">Pulmonology</a>
+                </h3>
+
+                <p class="card-text">
+                  Waxaan bixinaa baaritaan iyo daawayn casri ah oo loogu talagalay xanuunada neef-mareenka iyo sambabada, annagoo adeegsanayna qalabka ugu dambeeyay ee lagu ogaado xanuunada.
+                </p>
+
+                <button class="btn-circle" aria-label="read more about Pulmonology">
+                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                </button>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-4.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <h3 class="headline-sm card-title">
+                  <a href="#">Orthopedics</a>
+                </h3>
+
+                <p class="card-text">
+                  Waxaan bixinaa daryeel tayo leh oo loogu talagalay daawaynta lafaha, kala-goysyada, iyo muruqyada, annagoo adeegsanayna qalliinnada ugu horreeya iyo dhaqan-celinta casriga ah.
+                </p>
+
+                <button class="btn-circle" aria-label="read more about Orthopedics">
+                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                </button>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="section about" aria-labelledby="about-label">
+        <div class="container">
+
+          <div class="about-content">
+
+            <p class="section-subtitle title-lg has-after" id="about-label" data-reveal="left">About Us</p>
+
+            <h2 class="headline-md" data-reveal="left">Experienced Workers</h2>
+
+            <p class="section-text" data-reveal="left">
+              Waxaan leeyahay khibrad shaqo oo isbitaal, taas oo i bartay daryeelka bukaanka, la shaqaynta kooxaha caafimaadka, iyo maaraynta xaaladaha degdegga ah si xirfadaysan oo naxariis leh.
+            </p>
+
+            <ul class="tab-list" data-reveal="left">
+
+              <li>
+                <a href="./vision/vision.html"><button class="tab-btn active">Vision</button></a><
+              </li>
+
+              <li>
+                <a href="./vision/mission.html"><button class="tab-btn">Mission</button></a>
+              </li>
+
+              <li>
+                <a href="./vision/strategity.html"><button class="tab-btn">Strategy</button></a>
+              </li>
+
+            </ul>
+
+            <p class="tab-text" data-reveal="left">
+              Aragtideena waa inaan noqono xarunta caafimaad ee loogu kalsoonida badanyahay deegaanka, annagoo bixinaya daryeel tayo sare leh oo ku dhisnaan cilmi iyo tignoolajiyad casri ah, si aan u hagaajinno caafimaadka iyo nolosha bulshada aan u adeegno
+            </p>
+
+            <div class="wrapper">
+
+              <ul class="about-list">
+
+                <li class="about-item" data-reveal="left">
+                  <ion-icon name="checkmark-circle-outline"></ion-icon>
+
+                  <span class="span">Daryeel caafimaad oo hufan</span>
+                </li>
+
+                <li class="about-item" data-reveal="left">
+                  <ion-icon name="checkmark-circle-outline"></ion-icon>
+
+                  <span class="span">Dhakhaatiir aqoon u leh</span>
+                </li>
+
+                <li class="about-item" data-reveal="left">
+                  <ion-icon name="checkmark-circle-outline"></ion-icon>
+
+                  <span class="span">Qalabka caafimaadka ee ugu dambeeyay</span>
+                </li>
+
+                <li class="about-item" data-reveal="left">
+                  <ion-icon name="checkmark-circle-outline"></ion-icon>
+
+                  <span class="span">Adeeg degdeg ah oo 24/7 ah</span>
+                </li>
+
+              </ul>
+
+            </div>
+
+          </div>
+
+          <figure class="about-banner" data-reveal="right">
+            <img src="./assets/images/about-banner.png" width="554" height="678" loading="lazy" alt="about banner"
+              class="w-100">
+          </figure>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #LISTING
+      -->
+
+      <section class="section listing" aria-labelledby="listing-label">
+        <div class="container">
+
+          <ul class="grid-list">
+
+            <li>
+              <p class="section-subtitle title-lg" id="listing-label" data-reveal="left">Liiska Dhakhaatiirta</p>
+
+              <h2 class="headline-md" data-reveal="left">Ka dooro takhasuska aad u baahantahay</h2>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-1.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Cilmi-nafsiga</h3>
+
+                  <p class="card-text">Daryeelka caafimaadka maskaxda iyo nafsadda</p>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-2.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Cudurada Haweenka</h3>
+
+                  <p class="card-text">Daryeelka gaarka ah ee hooyada iyo dhallaanka.</p>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-4.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Cudurada Sambabada</h3>
+
+                  <p class="card-text">Baaritaanka iyo daawaynta neef-mareenka.</p>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-5.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Lafaha</h3>
+
+                  <p class="card-text">Daawaynta jabniinka iyo xanuunnada lafaha.</p>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-6.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Cudurada Carruurta</h3>
+
+                  <p class="card-text">Daryeelka caafimaadka carruurta ee heer walba</p>
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="listing-card" data-reveal="bottom">
+
+                <div class="card-icon">
+                  <img src="./assets/images/icon-7.png" width="71" height="71" loading="lazy" alt="icon">
+                </div>
+
+                <div>
+                  <h3 class="headline-sm card-title">Baaritaanka Lafaha</h3>
+
+                  <p class="card-text">Baaritaanka gaarka ah ee qaab-dhismeedka lafaha."</p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #BLOG
+      -->
+
+      <section class="section blog" aria-labelledby="blog-label">
+        <div class="container">
+
+          <p class="section-subtitle title-lg text-center" id="blog-label" data-reveal="bottom">
+            News & Article
+          </p>
+
+          <h2 class="section-title headline-md text-center" data-reveal="bottom">Latest Articles</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="blog-card has-before has-after" data-reveal="bottom">
+
+                <div class="meta-wrapper">
+
+                  <div class="card-meta">
+                    <ion-icon name="person-outline"></ion-icon>
+
+                    <span class="span">BY Dr. Ahmed Cali</span>
+                  </div>
+
+                  <div class="card-meta">
+                    <ion-icon name="folder-outline"></ion-icon>
+
+                    <span class="span">Wacyigelin</span>
+                  </div>
+
+                </div>
+
+                <h3 class="headline-sm card-title">5 Hab oo looga hortago cudurada xilliga isbedelka cimilada</h3>
+
+                <time class="title-sm date" datetime="2022-01-28">23 January, 2026</time>
+
+                <p class="card-text">
+                  Xilliyada isbedelka cimilada waxaa badana dillaaca cudurada hargabka. Baro talooyin muhiim ah oo aad...
+                </p>
+
+                <a href="./blog2/blog1.html" class="btn-text title-lg">Read More</a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card has-before has-after" data-reveal="bottom">
+
+                <div class="meta-wrapper">
+
+                  <div class="card-meta">
+                    <ion-icon name="person-outline"></ion-icon>
+
+                    <span class="span">By Admin</span>
+                  </div>
+
+                  <div class="card-meta">
+                    <ion-icon name="folder-outline"></ion-icon>
+
+                    <span class="span">Nafaqada
+</span>
+                  </div>
+
+                </div>
+
+                <h3 class="headline-sm card-title">Cuntooyinka dabiiciga ah ee kor u qaada difaaca jirka
+</h3>
+
+                <time class="title-sm date" datetime="2022-01-28">21 January, 2026</time>
+
+                <p class="card-text">
+                  Cunista miraha sida liinta iyo khudaarta cagaaran waxay jirka siiyaan awood uu iskaga difaaco fayras...
+
+
+                </p>
+
+                <a href="./blog2/blog2.html" class="btn-text title-lg">Read More</a>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card has-before has-after" data-reveal="bottom">
+
+                <div class="meta-wrapper">
+
+                  <div class="card-meta">
+                    <ion-icon name="person-outline"></ion-icon>
+
+                    <span class="span">By Dr. Sahra Jaamac</span>
+                  </div>
+
+                  <div class="card-meta">
+                    <ion-icon name="folder-outline"></ion-icon>
+
+                    <span class="span">Maskaxda</span>
+                  </div>
+
+                </div>
+
+                <h3 class="headline-sm card-title">Sidee loo maareeyaa walwalka (Stress) ee shaqada?</h3>
+
+                <time class="title-sm date" datetime="2022-01-28">19 January, 2026</time>
+
+                <p class="card-text">
+                 Caafimaadka maskaxdu waa udub dhexaadka nolosha. Halkan ka baro xeelado fudud oo aad stress-ka iskag...
+
+
+                </p>
+
+                <a href="./blog2/blog3.html" class="btn-text title-lg">Read More</a>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer" style="background-image: url('./images/footer-bg.png')">
+    <div class="container">
+
+      <div class="section footer-top">
+
+        <div class="footer-brand" data-reveal="bottom">
+
+          <a href="#" class="logo">
+            <img src="./Gemini_Generated_Image_9oqzgd9oqzgd9oqz-removebg-preview.png" width="136" height="46" loading="lazy" alt="Doclab home">
+          </a>
+
+          <ul class="contact-list has-after">
+
+            <li class="contact-item">
+
+              <div class="item-icon">
+                <ion-icon name="mail-open-outline"></ion-icon>
+              </div>
+
+              <div>
+                <p>
+                  Email Ugu Weyn : <a href="mailto:contact@gmail.com" class="contact-link">dhaptihospital@gmail.com</a>
+                </p>
+
+                <p>
+                  Weydiimo yar yar : <a href="mailto:Info@mail.com" class="contact-link">dhapti23@gmail.com</a>
+                </p>
+              </div>
+
+            </li>
+
+            <li class="contact-item">
+
+              <div class="item-icon">
+                <ion-icon name="call-outline"></ion-icon>
+              </div>
+
+              <div>
+                <p>
+                  Nambarka Xafiiska : <a href="tel:0029129102320" class="contact-link">+252615555555</a>
+                </p>
+
+                <p>
+                  Talefon Nambar : <a href="tel:000232439493" class="contact-link">+252616666666</a>
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="footer-list" data-reveal="bottom">
+
+          <p class="headline-sm footer-list-title">Nagu Saabsan</p>
+
+          <p class="text">
+            Ujeedada Isbitaalku Waa Inaan Bulshada Siino Daryeel Caafimaad
+            oo Casri ah, La isku Haleyn Karo, Isla Markaana la Heli Karo Mar Walba.
+          </p>
+
+          <address class="address">
+            <ion-icon name="map-outline"></ion-icon>
+
+            <span class="text">
+              Laanta 1aad,  Adaadda<br>
+              Baydhabo, Somalia
+            </span>
+          </address>
+
+        </div>
+
+        <ul class="footer-list" data-reveal="bottom">
+
+          <li>
+            <p class="headline-sm footer-list-title">Adeegyada</p>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Xaaladaha</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Liisyada</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Sida Ay U Shaqeyso</a>
+          </li>
+
+          <li>
+            <a href="./nav/services.html" target="_blank" class="text footer-link">Waxa aan Bixino</a>
+          </li>
+
+          <li>
+            <a href="./blogg/blog.html" target="_blank" class="text footer-link">Warbixinada Ugu Dambeeyay</a>
+          </li>
+
+          <li>
+            <a href="./contact/contact.html" target="_blank" class="text footer-link">Nala Soo xiriir</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list" data-reveal="bottom">
+
+          <li>
+            <p class="headline-sm footer-list-title">Bogaga Muhiinka ah</p>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Xaaladaha</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Shuruudaha Isticmaalka</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Adeegyadeena</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Kamid Noqo Dhakhaatiirta</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Liiska Martida Cusub</a>
+          </li>
+
+          <li>
+            <a href="#" class="text footer-link">Liiska Shaqaalaha</a>
+          </li>
+
+        </ul>
+
+        <div class="footer-list" data-reveal="bottom">
+
+          <p class="headline-sm footer-list-title">Is Diiwaangalin</p>
+
+          <form action="" class="footer-form">
+            <input type="email" name="email" placeholder="Email" class="input-field title-lg">
+
+            <button type="submit" class="btn has-before title-md">Is Diiwaangalin</button>
+          </form>
+
+          <p class="text">
+            Hel Wararkii Ugu Dambeeyay Email-kaaga.Mar Walba Waad Ka Bixi Kartaa Liiska 
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="text copyright">
+          &copy; Dhapti Hospital| All Rights Reserved by 👉(DH)
+        </p>
+
+        <ul class="social-list">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-google"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-pinterest"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
